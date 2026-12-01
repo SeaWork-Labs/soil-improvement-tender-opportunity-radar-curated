@@ -1,0 +1,19 @@
+display_name: "土壤改良招投标商机雷达【精选】"
+display_name_en: "Soil Improvement Tender Opportunity Radar Curated"
+short_description: "精选土壤改良剂与调理剂采购、改良作业与培肥施工、试验示范及效果评价商机，核验改良方向、采购类型与验收指标"
+description: "精选土壤改良剂与调理剂采购、改良作业与培肥施工、试验示范及效果评价招投标商机，按明确改良标的与采购活动证据分层，覆盖板结、瘠薄、黏重与障碍土层改良，排除土壤污染修复、矿山复绿、园林种植土及无改良措施的整治工程。"
+default_prompt: "使用 $soil-improvement-tender-opportunity-radar-curated 精选土壤改良招投标商机，并依据公告核验改良方向、采购类型、改良对象与面积、材料品目与验收指标。"
+examples_zh:
+  - "查全国近30天土壤改良项目的招标公告，先看第1页。"
+  - "核验这份公告写的是改良材料采购、改良作业施工还是技术服务，改良对象、面积、障碍因素与验收指标是否明确。"
+  - "分析近6个月土壤改良中标线索，区分改良剂与有机肥、改良作业、试验示范和效果评价金额，说明样本范围与限制。"
+examples_en:
+  - "Find nationwide soil improvement tenders from the last 30 days and show the first page."
+  - "Verify whether this notice covers amendment supply, improvement works or technical service, and whether the soil subject, area, limiting factors and acceptance indicators are stated."
+  - "Analyze six months of soil improvement awards, separating amendment and organic fertilizer, improvement works, demonstration and effect evaluation amounts, and state the sample limits."
+interface:
+  display_name: "土壤改良招投标商机雷达【精选】"
+  short_description: "精选土壤改良剂与调理剂采购、改良作业与培肥施工、试验示范及效果评价商机，核验改良方向、采购类型与验收指标"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $soil-improvement-tender-opportunity-radar-curated 查找并核验土壤改良商机。"
